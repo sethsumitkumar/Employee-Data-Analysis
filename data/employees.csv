@@ -1,0 +1,11 @@
+Employee_ID,Name,Age,Gender,Department,Experience,Salary,City,Performance
+101,Rahul,24,Male,IT,2,45000,Pune,Good
+102,Priya,28,Female,HR,5,60000,Mumbai,Excellent
+103,Aman,31,Male,Finance,7,72000,Delhi,Good
+104,Neha,26,Female,IT,3,52000,Bangalore,Average
+105,Rohit,35,Male,Sales,10,85000,Hyderabad,Excellent
+106,Anjali,29,Female,Marketing,6,65000,Pune,Good
+107,Vikas,27,Male,IT,4,58000,Delhi,Average
+108,Sneha,30,Female,Finance,8,78000,Mumbai,Excellent
+109,Karan,25,Male,Sales,2,47000,Bangalore,Good
+110,Pooja,32,Female,HR,9,82000,Hyderabad,Excellent
